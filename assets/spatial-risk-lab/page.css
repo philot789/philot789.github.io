@@ -16,8 +16,4 @@
 .srl-qr-link img{display:block;width:100%;height:auto;background:#fff;border-radius:3px}
 @media(max-width:736px){.srl-qr-card>a.srl-qr-link{max-width:220px}}
 
-.srl-universal-download {margin-top: 1.5rem;}
-.srl-universal-download .srl-qr-card {max-width: 40rem; margin-inline: auto;}
 
-.srl-universal-download {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem;}
-@media(max-width:700px){.srl-universal-download{grid-template-columns:1fr;}}
