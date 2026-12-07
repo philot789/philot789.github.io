@@ -1,15 +1,11 @@
 {
-  "updated": "2026-11-22",
+  "updated": "2026-12-07",
   "ios": {
     "url": "https://apps.apple.com/gb/app/spatial-risk-lab/id6826859066",
     "available": true
   },
   "android": {
     "url": "https://play.google.com/store/apps/details?id=com.philippotto.spatialrisklab",
-    "available": false
-  },
-  "androidTest": {
-    "groupUrl": "https://groups.google.com/g/spatialrisklab",
-    "optInUrl": null
+    "available": true
   }
 }
